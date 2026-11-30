@@ -4,8 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "lint": "node --check src/*.mjs",
-    "test": "node --test test/",
+    "lint": "node scripts/lint.mjs",
+    "test": "node --test \"test/*.test.mjs\"",
     "build": "node -e \"import('./src/index.mjs').then(()=>console.log('build ok'))\""
   }
 }
