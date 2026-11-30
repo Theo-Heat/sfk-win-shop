@@ -1,0 +1,11 @@
+{
+  "name": "sfk-win-shop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "node --check src/*.mjs",
+    "test": "node --test test/",
+    "build": "node -e \"import('./src/index.mjs').then(()=>console.log('build ok'))\""
+  }
+}
